@@ -149,15 +149,9 @@ const SeventhBlog = () => {
 
             <p className="text-muted fs-5 lh-base text-start mt-4">
               Finding the right{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 water pump dealers in Lahore
-              </a>{' '}
+              {' '}
               is harder than it looks. Every shop says its pumps are original. Few can prove it. A wrong pick means burnt motors, wasted money, and days without water. This guide shows you how to spot a trusted seller, so you buy the right pump the first time.
             </p>
           </header>
@@ -218,26 +212,18 @@ const SeventhBlog = () => {
             <h3 className="fw-bold text-dark h5 mt-4 mb-2">Submersible Pump Dealers in Lahore</h3>
             <p className="text-secondary lh-lg">
               Choose{' '}
-              <a
-                href="https://asianpumpspk.com/blog/submersible-pumps-in-pakistan-buying-guide"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+             
                 submersible pump dealers in Lahore
-              </a>{' '}
+              {' '}
               if you have a borewell or tubewell. These pumps sit under water and push it up to the surface. A good dealer asks about your well depth and water level before they suggest a model.
             </p>
 
             <h3 className="fw-bold text-dark h5 mt-4 mb-2">Centrifugal Pump Dealers in Lahore</h3>
             <p className="text-secondary lh-lg">
               Look for{' '}
-              <a
-                href="https://asianpumpspk.com/blog/centrifugal-pumps-pakistan-industrial-fire-fighting-use"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 centrifugal pump dealers in Lahore
-              </a>{' '}
+              {' '}
               if you pull water from a tank, canal, or shallow source. These pumps suit gardens, farms, and small factories. They are easy to maintain and simple to use.
             </p>
 
@@ -263,12 +249,15 @@ const SeventhBlog = () => {
           {/* Section 3 */}
           <section className="mb-5">
             <h2 className="fw-bold text-dark h3 mb-2">
-              What Is an <span style={{ color: '#2fd838' }}>Authorized Water Pump Dealer?</span>
+              What Is an <span style={{ color: '#2fd838' }}>Authorized  Water Pump Dealer?</span>
             </h2>
             <div className="heading-underline mb-4"></div>
 
             <p className="text-secondary lh-lg">
-              An authorized water pump dealer buys pumps from the brand or its official partner. That means original products, a valid warranty, and real spare parts. Here is what you get from an authorized seller:
+              An authorized <a  href="https://asianpumpspk.com/blog/solar-water-pump-systems-in-pakistan"
+                className="fw-semibold text-decoration-none"
+                style={{ color: '#1d4ed8' }}
+              > water pump dealer </a> buys pumps from the brand or its official partner. That means original products, a valid warranty, and real spare parts. Here is what you get from an authorized seller:
             </p>
 
             <ul className="list-group list-group-flush mb-4">
@@ -299,7 +288,7 @@ const SeventhBlog = () => {
             <div className="heading-underline mb-4"></div>
 
             <p className="text-secondary lh-lg">
-              Visit the water pump shop in Lahore before you pay. Use this checklist:
+              Visit the <a href="https://share.google/4Frxw3bIJFKafJh36"> water pump shop</a> in Lahore before you pay. Use this checklist:
             </p>
 
             <ul className="list-group list-group-flush mb-4">
@@ -400,33 +389,17 @@ const SeventhBlog = () => {
             <div className="heading-underline mb-4"></div>
             <p className="text-secondary lh-lg">
               Picking the right water pump dealers in Lahore takes a few simple checks. Look for original pumps, a valid warranty, and a team that repairs what it sells. Match the dealer to your need, whether you want a submersible, booster, centrifugal, or solar pump.{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 Asian Pumps
-              </a>{' '}
+              {' '}
               gives you all of that under one roof. Call{' '}
-              <a
-                href="https://asianpumpspk.com/#contact"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 Asian Pumps
-              </a>{' '}
+              {' '}
               today or visit{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 the official website
-              </a>
+              
               , and tell us what your water system needs.
             </p>
           </section>

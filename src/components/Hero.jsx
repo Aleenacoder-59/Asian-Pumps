@@ -60,7 +60,8 @@ const Hero = () => {
             </h2>
 
             <p className="hero-description text-black">
-              Asian Pumps delivers high-quality submersible pumps, centrifugal pumps, turbine pumps and solar water pumping systems across Pakistan since 1974. We serve industrial, commercial, agricultural and residential customers with reliable pumps at the best prices.
+               <a href="https://share.google/4Frxw3bIJFKafJh36" className="fw-semibold text-decoration-none"
+                style={{ color: '#000000' }}> Asian Pumps </a> delivers high-quality submersible pumps, centrifugal pumps, turbine pumps and solar water pumping systems across Pakistan since 1974. We serve industrial, commercial, agricultural and residential customers with reliable pumps at the best prices.
             </p>
 
             <div className="hero-tags text-black">

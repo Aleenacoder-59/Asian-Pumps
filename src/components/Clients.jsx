@@ -76,7 +76,8 @@ const Clients = () => {
           </h2>
           <div className="collab-title-underline mb-3"></div>
           <p className='text-center text-secondary mt-2'>
-            Asian Pumps has supplied water pumps and pumping solutions to <br /> international, commercial, industrial, agricultural and residential clients across Pakistan since 1974.
+            Asian Pumps has supplied  <a href="https://asianpumpspk.com/blog/top-water-pump-suppliers-in-lahore-2026-guide" className="fw-semibold text-decoration-none"
+              style={{ color: '#1d4ed8' }}> water pumps and pumping solutions</a> to <br /> international, commercial, industrial, agricultural and residential clients across Pakistan since 1974.
           </p>
         </Col>
       </Row>

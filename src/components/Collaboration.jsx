@@ -31,7 +31,9 @@ const Collaboration = () => {
         
           <Col lg={6} className="ps-lg-5">
             <p className="collab-description">
-              Asian Pumps works directly with established manufacturers in Turkey to bring quality water pumps to Pakistan at competitive prices, with consistent quality and transparent sourcing.
+              Asian Pumps works directly with established manufacturers in Turkey to bring 
+              <a href="https://asianpumpspk.com/blog/top-water-pump-suppliers-in-lahore-2026-guide" className="fw-semibold text-decoration-none"
+                style={{ color: '#1d4ed8' }}> quality water pumps to Pakistan</a> at competitive prices, with consistent quality and transparent sourcing.
             </p>
 
             <div className="collab-list">

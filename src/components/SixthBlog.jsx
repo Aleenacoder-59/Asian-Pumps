@@ -23,17 +23,19 @@ const SixthBlog = () => {
   ];
 
   const suppliers = [
-    {
-      title: "1. Asian Pumps: Best for Turkish Pumps and Full Service",
-      description:
-        "Asian Pumps has served Pakistan since 1974. We began as water boring pioneers, and today we supply homes, farms, shops, and factories. We work directly with manufacturers in Turkey, so you get original pumps without a middleman.",
-      points: [
-        "Submersible, centrifugal, booster, turbine, and solar pumps",
-        "Repair and installation by our own team",
-        "24/7 support when your pump stops"
-      ],
-      bestFor: "Buyers who want original pumps and service after the sale."
-    },
+   {
+    title: "1. Asian Pumps: Best for Turkish Pumps and Full Service",
+    linkLabel: "Asian Pumps",
+    linkUrl: "https://share.google/4Frxw3bIJFKafJh36",
+    description:
+      "  Asian Pumps has served Pakistan since 1974. We began as water boring pioneers, and today we supply homes, farms, shops, and factories. We work directly with manufacturers in Turkey, so you get original pumps without a middleman.",
+    points: [
+      "Submersible, centrifugal, booster, turbine, and solar pumps",
+      "Repair and installation by our own team",
+      "24/7 support when your pump stops"
+    ],
+    bestFor: "Buyers who want original pumps and service after the sale."
+  },
     {
       title: "2. Tullu Pumps: Best for a Local Brand",
       description:
@@ -254,23 +256,13 @@ const SixthBlog = () => {
 
             <p className="text-muted fs-5 lh-base text-start mt-4">
               Need a pump that works on day one and keeps working for years? Start with the{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+             
                 top water pump suppliers in Lahore
-              </a>
+              
               . The right pick saves you repair bills, stops water cuts, and gives you someone to call when trouble starts. We compared ten trusted names so you can find the{' '}
-              <a
-                href="https://asianpumpspk.com/blog/best-water-pumps-in-lahore-2026-buyers-guide"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+              
                 best water pumps in Lahore
-              </a>{' '}
+              {' '}
               for your home, farm, or business.
             </p>
           </header>
@@ -353,7 +345,11 @@ const SixthBlog = () => {
             <div className="heading-underline mb-4"></div>
 
             <p className="text-secondary lh-lg">
-              Use this short checklist before you pay any water pump suppliers in Lahore:
+              Use this short checklist before you pay any  <a
+                href="https://asianpumpspk.com/blog/best-water-pumps-in-lahore-2026-buyers-guide"
+                className="fw-semibold text-decoration-none"
+                style={{ color: '#1d4ed8' }}
+              >water pump suppliers in Lahore:</a>
             </p>
 
             <ul className="list-group list-group-flush mb-4">
@@ -383,33 +379,17 @@ const SixthBlog = () => {
             <div className="heading-underline mb-4"></div>
             <p className="text-secondary lh-lg">
               Choosing from the top water pump suppliers in Lahore gets easy when you know what to check. Look for original products, a wide range, and fast service. Global brands give you solid options, but{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+            
                 Asian Pumps
-              </a>{' '}
+              {' '}
               gives you more. You get direct Turkish pumps, clear advice, and repair under one roof. Call{' '}
-              <a
-                href="https://asianpumpspk.com/#contact"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+             
                 Asian Pumps
-              </a>{' '}
+              {' '}
               today or visit{' '}
-              <a
-                href="https://asianpumpspk.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fw-semibold text-decoration-none"
-                style={{ color: '#1d4ed8' }}
-              >
+           
                 asianpumpspk.com
-              </a>{' '}
+              {' '}
               to find the right pump for your need.
             </p>
           </section>
